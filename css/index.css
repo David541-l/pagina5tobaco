@@ -1,0 +1,76 @@
+body{ background: url("../imagenes/fondo.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+a{
+    font-size: 30px;
+    text-decoration:none;
+    margin: 20px;
+    background: rgb(79, 231, 9);
+    padding: 15px;
+    display: inline-block;
+    color: #E80202;
+    box-shadow: 5px 5px 5px rgb(6, 79, 214)
+}
+
+a:hover{
+    box-shadow: 3px 3px 3px rgb(255, 60, 0);
+    background:rgb(5, 5, 231);
+    color: aqua;
+}
+
+a:active{ 
+    box-shadow: none;
+    background: #2779F5;
+    color: #E80202;
+}
+
+
+div{
+     width:75% ;
+     background: red;
+     margin: 25px; 
+     padding: 5px;
+     border: 5px solid rgb(1, 119, 230);
+
+}
+
+h1{
+    color: red;
+    font-size: 45px;
+}
+
+h2{
+    color:rgb(5, 172, 250);
+    font-size: 35px;
+    font-family: ALGERIAN;
+}
+
+h3{
+    color: rgb(9, 102, 9);
+    font-size: 30px;
+}
+
+p{
+    color:rgb(9, 9, 141);
+    font-size: 20px;
+}
+
+img{
+    width: 350px;
+    height: 250px;
+    margin: 20px;
+    border-radius: 50px;
+    border: 10px solid #2779F5;
+}
+  
+video{
+    width: 350px;
+    height: 250px;
+    margin: 20px;
+    border-radius: 50px;
+    border: 10px solid #E80202 ;
+}
